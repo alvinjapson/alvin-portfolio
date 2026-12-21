@@ -20,8 +20,6 @@
     <header>
         <nav class="navbar">
 
-            <a href="#home" class="logo">AJ<span>.</span></a>
-
             <button class="menu-toggle"
                 id="menu-toggle"
                 aria-label="Toggle navigation"
@@ -38,7 +36,9 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <button id="theme-button">☀️ Light Mode</button>
+            <button id="theme-button" aria-label="Toggle light and dark mode">
+                ☀️
+            </button>
 
         </nav>
     </header>
@@ -76,10 +76,6 @@
                     </a>
 
                 </div>
-
-                <button id="welcome-button" class="welcome-btn">
-                    Welcome Message
-                </button>
 
             </div>
 
@@ -190,6 +186,7 @@
 
             <div class="card-grid">
 
+
                 <article class="info-card project-card" data-category="electronics">
 
                     <span class="project-tag">TELECOMMUNICATIONS</span>
@@ -205,12 +202,14 @@
                     <p class="project-tools">
                         DMR | IP Networking | Radio Systems
                     </p>
-                    <button class="project-details-btn"
-                        onclick="openProject('radio')">
+
+                    <a href="./radio-communication.html"
+                    class="project-details-btn">
                         View Project Details →
-                    </button>
+                    </a>
 
                 </article>
+
 
                 <article class="info-card project-card" data-category="aftersales">
 
@@ -227,10 +226,10 @@
                     <p class="project-tools">
                         Java | Android | Database | Google Drive API
                     </p>
-                    <button class="project-details-btn"
-                        onclick="openProject('aftersales')">
+                    <a href="./aftersales-system.html"
+                    class="project-details-btn">
                         View Project Details →
-                    </button>
+                    </a>
 
                 </article>
 
@@ -249,10 +248,10 @@
                     <p class="project-tools">
                         Java | XML | Android Studio
                     </p>
-                    <button class="project-details-btn"
-                        onclick="openProject('android')">
+                    <a href="./android-projects.html"
+                    class="project-details-btn">
                         View Project Details →
-                    </button>
+                    </a>
 
                 </article>
 
@@ -295,7 +294,7 @@
 
             <div class="experience-item">
 
-                <h3>Regional Aftersales Manager</h3>
+                <h3>Aftersales Manager</h3>
 
                 <p class="experience-type">
                     Technical Support and Aftersales Operations
@@ -324,7 +323,7 @@
                 I would be happy to connect.
             </p>
 
-            <a href="mailto:YOUR_EMAIL@example.com"
+            <a href="mailto:alvinjapson@gmail.com"
                 class="btn primary">
                 Send Me an Email
             </a>

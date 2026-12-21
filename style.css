@@ -660,3 +660,172 @@ body.light-mode .modal-content {
     background: #ffffff;
     color: #191919;
 }
+.project-details-btn {
+    display: inline-block;
+    background: transparent;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.project-details-btn:hover {
+    background: #d4af37;
+    color: #0a0a0a;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   LIGHT MODE - VISIBILITY FIX
+================================= */
+
+body.light-mode {
+    --background: #f5f5f5;
+    --secondary: #ffffff;
+    --card: #ffffff;
+    --text: #222222;
+    --muted: #555555;
+    --accent: #9a7500;
+
+    background: #f5f5f5;
+    color: #222222;
+}
+
+/* Main headings and text */
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode h4 {
+    color: #191919 !important;
+}
+
+body.light-mode p,
+body.light-mode li,
+body.light-mode span,
+body.light-mode label {
+    color: #444444;
+}
+
+/* Navigation */
+body.light-mode .navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #dddddd;
+}
+
+body.light-mode .navbar a,
+body.light-mode .logo {
+    color: #222222;
+}
+
+/* Sections and cards */
+body.light-mode .section,
+body.light-mode .info-card,
+body.light-mode .project-card {
+    color: #222222;
+}
+
+body.light-mode .info-card,
+body.light-mode .project-card {
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Project labels and technology text */
+body.light-mode .project-tag,
+body.light-mode .project-tools {
+    color: #806000 !important;
+}
+
+/* Project detail buttons */
+body.light-mode .project-details-btn {
+    color: #806000;
+    border-color: #806000;
+}
+
+body.light-mode .project-details-btn:hover {
+    background: #806000;
+    color: #ffffff;
+}
+
+/* General buttons */
+body.light-mode .btn.primary {
+    background: #9a7500;
+    color: #ffffff;
+}
+
+/* Links */
+body.light-mode a {
+    color: #806000;
+}
+
+/* Lists */
+body.light-mode ul li {
+    color: #444444;
+}
+
+/* Footer */
+body.light-mode footer {
+    background: #ffffff;
+    color: #333333;
+    border-top: 1px solid #dddddd;
+}
+
+
+/* PROFESSIONAL EXPERIENCE LIGHT MODE */
+
+body.light-mode #experience.dark-section {
+    background: #f5f5f5 !important;
+    color: #222222 !important;
+}
+
+body.light-mode #experience.dark-section .section-label {
+    color: #806000 !important;
+}
+
+body.light-mode #experience.dark-section h2,
+body.light-mode #experience.dark-section h3 {
+    color: #191919 !important;
+}
+
+body.light-mode #experience.dark-section p {
+    color: #444444 !important;
+}
+
+body.light-mode #experience.dark-section .experience-item {
+    background: #ffffff !important;
+    color: #222222 !important;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+body.light-mode #experience.dark-section .experience-type {
+    color: #806000 !important;
+}
+
+/* FEATURED PROJECT FILTERS - LIGHT MODE */
+
+body.light-mode .project-filters .filter-btn {
+    background: #ffffff !important;
+    color: #806000 !important;
+    border: 1px solid #806000 !important;
+}
+
+body.light-mode .project-filters .filter-btn:hover,
+body.light-mode .project-filters .filter-btn.active {
+    background: #806000 !important;
+    color: #ffffff !important;
+    border-color: #806000 !important;
+}
+
+/* Smooth transition */
+.project-filters .filter-btn {
+    transition: all 0.3s ease;
+}

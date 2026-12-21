@@ -54,41 +54,61 @@ if (menuToggle && navLinks) {
    3. DARK / LIGHT MODE
 ================================= */
 
+// THEME MODE - SHARED ACROSS PAGES
+
 const themeButton = document.getElementById("theme-button");
 
-if (themeButton) {
+// Load saved theme
+const savedTheme = localStorage.getItem("portfolio-theme");
 
-    themeButton.addEventListener("click", function() {
+if (savedTheme === "light") {
+    document.body.classList.add("light-mode");
+} else {
+    document.body.classList.remove("light-mode");
+}
+
+// Update icon based on current theme
+function updateThemeIcon() {
+    if (!themeButton) return;
+
+    const isLightMode = document.body.classList.contains("light-mode");
+
+    themeButton.textContent = isLightMode ? "🌙" : "☀️";
+
+    themeButton.setAttribute(
+        "aria-label",
+        isLightMode ? "Switch to dark mode" : "Switch to light mode"
+    );
+
+    themeButton.setAttribute("title", 
+        isLightMode ? "Dark Mode" : "Light Mode"
+    );
+}
+
+// Display correct icon on page load
+updateThemeIcon();
+
+// Theme toggle
+if (themeButton) {
+    themeButton.addEventListener("click", () => {
 
         document.body.classList.toggle("light-mode");
 
-        const lightMode =
-            document.body.classList.contains("light-mode");
+        const currentTheme =
+            document.body.classList.contains("light-mode")
+                ? "light"
+                : "dark";
 
-        themeButton.textContent = lightMode
-            ? "🌙 Dark Mode"
-            : "☀️ Light Mode";
+        localStorage.setItem("portfolio-theme", currentTheme);
 
+        updateThemeIcon();
     });
-
 }
-
 
 /* =================================
    4. WELCOME NOTIFICATION
 ================================= */
 
-const welcomeButton = document.getElementById("welcome-button");
-
-if (welcomeButton) {
-
-    welcomeButton.addEventListener("click", function() {
-
-        alert("Welcome to Alvin Japson's Professional Portfolio!");
-
-    });
-
-}
 // Project Filtering
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
